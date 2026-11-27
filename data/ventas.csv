@@ -1,0 +1,1001 @@
+id,vendedor,sede,producto,cantidad,precio,fecha
+1,Andrés,Cali,Portátil,4,2500000,2026-05-21
+2,Carlos,Bogotá,Monitor,2,850000,2026-10-07
+3,Camila,Cali,Portátil,2,2500000,2026-01-16
+4,Carlos,Bogotá,Disco SSD,9,280000,2026-01-14
+5,Daniel,Bogotá,Disco SSD,4,280000,2026-08-03
+6,Valentina,Medellín,Audífonos,3,180000,2026-01-04
+7,Camila,Cali,Tablet,3,1200000,2026-05-23
+8,Andrea,Bogotá,Monitor,7,850000,2026-02-17
+9,Andrea,Bogotá,Tablet,1,1200000,2026-05-16
+10,Camila,Cali,Disco SSD,7,280000,2026-03-05
+11,Daniel,Bogotá,Audífonos,10,180000,2026-07-05
+12,Daniel,Bogotá,Monitor,4,850000,2026-01-24
+13,Laura,Medellín,Mouse,7,65000,2026-02-21
+14,Santiago,Medellín,Tablet,6,1200000,2026-03-25
+15,Laura,Medellín,Audífonos,10,180000,2026-02-06
+16,Andrés,Cali,Disco SSD,3,280000,2026-05-06
+17,Santiago,Medellín,Audífonos,4,180000,2026-10-13
+18,Camila,Cali,Portátil,1,2500000,2026-04-28
+19,Santiago,Medellín,Audífonos,4,180000,2026-02-03
+20,Sebastián,Cali,Tablet,8,1200000,2026-04-19
+21,Valentina,Medellín,Webcam,5,150000,2026-03-15
+22,Carlos,Bogotá,Disco SSD,5,280000,2026-10-03
+23,Sebastián,Cali,Impresora,7,650000,2026-10-26
+24,Laura,Medellín,Teclado,8,120000,2026-09-18
+25,Carlos,Bogotá,Monitor,3,850000,2026-03-20
+26,Camila,Cali,Memoria USB,7,45000,2026-02-02
+27,Valentina,Medellín,Webcam,5,150000,2026-09-28
+28,Andrés,Cali,Monitor,5,850000,2026-10-02
+29,Camila,Cali,Monitor,7,850000,2026-05-31
+30,Andrea,Bogotá,Portátil,9,2500000,2026-05-15
+31,Daniel,Bogotá,Monitor,9,850000,2026-06-02
+32,Andrés,Cali,Teclado,3,120000,2026-07-11
+33,Sebastián,Cali,Portátil,8,2500000,2026-06-15
+34,Carlos,Bogotá,Tablet,4,1200000,2026-06-07
+35,Carlos,Bogotá,Memoria USB,2,45000,2026-02-10
+36,Camila,Cali,Monitor,3,850000,2026-09-30
+37,Daniel,Bogotá,Webcam,3,150000,2026-10-09
+38,Valentina,Medellín,Memoria USB,4,45000,2026-08-05
+39,Sebastián,Cali,Mouse,7,65000,2026-06-09
+40,Sebastián,Cali,Tablet,9,1200000,2026-08-13
+41,Laura,Medellín,Mouse,2,65000,2026-04-26
+42,Laura,Medellín,Memoria USB,4,45000,2026-10-11
+43,Andrés,Cali,Portátil,1,2500000,2026-02-06
+44,Carlos,Bogotá,Portátil,2,2500000,2026-06-19
+45,Andrés,Cali,Audífonos,4,180000,2026-09-06
+46,Andrés,Cali,Memoria USB,8,45000,2026-10-23
+47,Andrea,Bogotá,Impresora,2,650000,2026-04-08
+48,Daniel,Bogotá,Impresora,7,650000,2026-07-01
+49,Santiago,Medellín,Portátil,1,2500000,2026-02-20
+50,Valentina,Medellín,Tablet,4,1200000,2026-02-25
+51,Carlos,Bogotá,Disco SSD,3,280000,2026-08-18
+52,Laura,Medellín,Audífonos,4,180000,2026-08-25
+53,Andrea,Bogotá,Disco SSD,1,280000,2026-02-20
+54,Sebastián,Cali,Portátil,4,2500000,2026-02-17
+55,Andrea,Bogotá,Webcam,4,150000,2026-09-04
+56,Laura,Medellín,Teclado,1,120000,2026-07-14
+57,Santiago,Medellín,Webcam,7,150000,2026-05-27
+58,Sebastián,Cali,Disco SSD,3,280000,2026-09-07
+59,Andrea,Bogotá,Mouse,10,65000,2026-01-30
+60,Sebastián,Cali,Portátil,1,2500000,2026-06-10
+61,Daniel,Bogotá,Webcam,9,150000,2026-09-15
+62,Carlos,Bogotá,Disco SSD,3,280000,2026-02-11
+63,Daniel,Bogotá,Monitor,7,850000,2026-05-01
+64,Daniel,Bogotá,Mouse,10,65000,2026-10-24
+65,Daniel,Bogotá,Monitor,10,850000,2026-08-03
+66,Sebastián,Cali,Tablet,4,1200000,2026-05-14
+67,Sebastián,Cali,Tablet,5,1200000,2026-05-03
+68,Laura,Medellín,Audífonos,6,180000,2026-08-23
+69,Carlos,Bogotá,Webcam,2,150000,2026-10-16
+70,Daniel,Bogotá,Mouse,5,65000,2026-09-17
+71,Andrea,Bogotá,Monitor,6,850000,2026-05-06
+72,Laura,Medellín,Webcam,5,150000,2026-10-06
+73,Sebastián,Cali,Disco SSD,9,280000,2026-01-05
+74,Valentina,Medellín,Monitor,5,850000,2026-03-10
+75,Carlos,Bogotá,Disco SSD,5,280000,2026-03-21
+76,Valentina,Medellín,Mouse,4,65000,2026-06-25
+77,Sebastián,Cali,Audífonos,8,180000,2026-09-16
+78,Laura,Medellín,Monitor,5,850000,2026-08-05
+79,Carlos,Bogotá,Tablet,5,1200000,2026-03-08
+80,Daniel,Bogotá,Webcam,7,150000,2026-10-10
+81,Andrés,Cali,Monitor,3,850000,2026-02-08
+82,Andrés,Cali,Tablet,9,1200000,2026-10-26
+83,Andrea,Bogotá,Teclado,5,120000,2026-01-22
+84,Laura,Medellín,Tablet,4,1200000,2026-04-18
+85,Andrés,Cali,Tablet,7,1200000,2026-10-14
+86,Sebastián,Cali,Teclado,3,120000,2026-05-02
+87,Andrea,Bogotá,Portátil,6,2500000,2026-04-02
+88,Valentina,Medellín,Mouse,3,65000,2026-05-17
+89,Andrés,Cali,Impresora,8,650000,2026-01-20
+90,Carlos,Bogotá,Webcam,5,150000,2026-06-29
+91,Carlos,Bogotá,Portátil,7,2500000,2026-04-09
+92,Santiago,Medellín,Monitor,6,850000,2026-05-23
+93,Sebastián,Cali,Impresora,6,650000,2026-10-02
+94,Carlos,Bogotá,Audífonos,10,180000,2026-04-02
+95,Laura,Medellín,Monitor,6,850000,2026-08-11
+96,Camila,Cali,Impresora,2,650000,2026-09-19
+97,Valentina,Medellín,Mouse,1,65000,2026-05-11
+98,Camila,Cali,Portátil,9,2500000,2026-09-24
+99,Sebastián,Cali,Mouse,7,65000,2026-07-06
+100,Daniel,Bogotá,Tablet,2,1200000,2026-06-10
+101,Camila,Cali,Disco SSD,7,280000,2026-06-08
+102,Santiago,Medellín,Audífonos,3,180000,2026-10-11
+103,Andrea,Bogotá,Impresora,10,650000,2026-03-31
+104,Camila,Cali,Impresora,1,650000,2026-10-08
+105,Santiago,Medellín,Mouse,10,65000,2026-08-09
+106,Sebastián,Cali,Tablet,8,1200000,2026-08-27
+107,Valentina,Medellín,Mouse,8,65000,2026-09-19
+108,Andrés,Cali,Monitor,9,850000,2026-05-26
+109,Sebastián,Cali,Memoria USB,2,45000,2026-06-21
+110,Daniel,Bogotá,Audífonos,4,180000,2026-04-26
+111,Carlos,Bogotá,Portátil,8,2500000,2026-05-06
+112,Andrés,Cali,Webcam,10,150000,2026-08-01
+113,Daniel,Bogotá,Impresora,7,650000,2026-09-11
+114,Carlos,Bogotá,Portátil,7,2500000,2026-02-24
+115,Carlos,Bogotá,Disco SSD,1,280000,2026-08-26
+116,Andrés,Cali,Monitor,3,850000,2026-08-22
+117,Valentina,Medellín,Disco SSD,10,280000,2026-10-14
+118,Santiago,Medellín,Memoria USB,7,45000,2026-09-16
+119,Camila,Cali,Teclado,8,120000,2026-09-01
+120,Laura,Medellín,Audífonos,8,180000,2026-09-24
+121,Andrés,Cali,Audífonos,2,180000,2026-08-14
+122,Camila,Cali,Mouse,6,65000,2026-05-20
+123,Valentina,Medellín,Monitor,3,850000,2026-03-12
+124,Andrea,Bogotá,Teclado,2,120000,2026-04-20
+125,Santiago,Medellín,Tablet,8,1200000,2026-10-05
+126,Laura,Medellín,Mouse,7,65000,2026-08-04
+127,Sebastián,Cali,Portátil,7,2500000,2026-10-22
+128,Laura,Medellín,Tablet,7,1200000,2026-06-02
+129,Valentina,Medellín,Disco SSD,8,280000,2026-04-23
+130,Andrea,Bogotá,Impresora,1,650000,2026-09-06
+131,Santiago,Medellín,Impresora,8,650000,2026-03-26
+132,Daniel,Bogotá,Disco SSD,7,280000,2026-01-14
+133,Sebastián,Cali,Portátil,7,2500000,2026-02-12
+134,Andrea,Bogotá,Teclado,5,120000,2026-01-26
+135,Santiago,Medellín,Mouse,6,65000,2026-08-21
+136,Santiago,Medellín,Audífonos,5,180000,2026-08-04
+137,Andrea,Bogotá,Portátil,1,2500000,2026-10-04
+138,Laura,Medellín,Monitor,1,850000,2026-01-21
+139,Carlos,Bogotá,Portátil,4,2500000,2026-03-20
+140,Andrea,Bogotá,Monitor,4,850000,2026-10-16
+141,Valentina,Medellín,Audífonos,3,180000,2026-07-08
+142,Sebastián,Cali,Monitor,5,850000,2026-03-25
+143,Daniel,Bogotá,Portátil,10,2500000,2026-06-09
+144,Camila,Cali,Impresora,2,650000,2026-04-12
+145,Sebastián,Cali,Mouse,5,65000,2026-02-22
+146,Sebastián,Cali,Monitor,1,850000,2026-10-17
+147,Valentina,Medellín,Impresora,2,650000,2026-07-09
+148,Sebastián,Cali,Tablet,7,1200000,2026-01-07
+149,Laura,Medellín,Impresora,8,650000,2026-07-05
+150,Andrés,Cali,Impresora,9,650000,2026-04-01
+151,Camila,Cali,Memoria USB,8,45000,2026-10-03
+152,Santiago,Medellín,Memoria USB,6,45000,2026-05-18
+153,Carlos,Bogotá,Audífonos,4,180000,2026-08-19
+154,Valentina,Medellín,Memoria USB,6,45000,2026-07-14
+155,Andrea,Bogotá,Tablet,8,1200000,2026-04-04
+156,Andrea,Bogotá,Audífonos,5,180000,2026-06-24
+157,Sebastián,Cali,Audífonos,1,180000,2026-10-12
+158,Andrés,Cali,Monitor,7,850000,2026-05-04
+159,Valentina,Medellín,Mouse,8,65000,2026-09-01
+160,Laura,Medellín,Monitor,4,850000,2026-05-31
+161,Valentina,Medellín,Mouse,10,65000,2026-06-06
+162,Santiago,Medellín,Disco SSD,6,280000,2026-09-29
+163,Valentina,Medellín,Disco SSD,6,280000,2026-06-19
+164,Camila,Cali,Audífonos,5,180000,2026-06-06
+165,Carlos,Bogotá,Mouse,2,65000,2026-06-11
+166,Sebastián,Cali,Teclado,4,120000,2026-04-09
+167,Camila,Cali,Audífonos,9,180000,2026-10-29
+168,Camila,Cali,Monitor,5,850000,2026-04-10
+169,Andrea,Bogotá,Teclado,1,120000,2026-06-04
+170,Sebastián,Cali,Teclado,1,120000,2026-05-21
+171,Daniel,Bogotá,Audífonos,8,180000,2026-03-06
+172,Carlos,Bogotá,Memoria USB,8,45000,2026-05-26
+173,Santiago,Medellín,Tablet,1,1200000,2026-04-05
+174,Santiago,Medellín,Monitor,7,850000,2026-02-03
+175,Laura,Medellín,Memoria USB,3,45000,2026-01-28
+176,Daniel,Bogotá,Audífonos,4,180000,2026-02-13
+177,Daniel,Bogotá,Impresora,9,650000,2026-04-26
+178,Santiago,Medellín,Webcam,10,150000,2026-06-02
+179,Santiago,Medellín,Memoria USB,10,45000,2026-01-31
+180,Andrés,Cali,Mouse,5,65000,2026-04-19
+181,Andrés,Cali,Teclado,3,120000,2026-05-03
+182,Andrés,Cali,Teclado,7,120000,2026-01-02
+183,Valentina,Medellín,Memoria USB,5,45000,2026-08-29
+184,Carlos,Bogotá,Audífonos,8,180000,2026-05-25
+185,Daniel,Bogotá,Mouse,10,65000,2026-05-16
+186,Andrés,Cali,Impresora,9,650000,2026-02-28
+187,Daniel,Bogotá,Teclado,3,120000,2026-05-17
+188,Carlos,Bogotá,Teclado,10,120000,2026-06-07
+189,Sebastián,Cali,Audífonos,2,180000,2026-08-13
+190,Valentina,Medellín,Audífonos,5,180000,2026-07-26
+191,Sebastián,Cali,Webcam,2,150000,2026-08-13
+192,Andrés,Cali,Impresora,10,650000,2026-06-15
+193,Laura,Medellín,Monitor,10,850000,2026-04-28
+194,Andrés,Cali,Audífonos,1,180000,2026-10-23
+195,Andrea,Bogotá,Disco SSD,5,280000,2026-08-15
+196,Daniel,Bogotá,Impresora,2,650000,2026-09-09
+197,Santiago,Medellín,Impresora,6,650000,2026-06-20
+198,Andrés,Cali,Teclado,7,120000,2026-06-18
+199,Camila,Cali,Audífonos,9,180000,2026-07-25
+200,Andrea,Bogotá,Monitor,5,850000,2026-06-11
+201,Laura,Medellín,Impresora,1,650000,2026-09-21
+202,Sebastián,Cali,Webcam,1,150000,2026-07-31
+203,Daniel,Bogotá,Tablet,8,1200000,2026-09-13
+204,Carlos,Bogotá,Audífonos,3,180000,2026-10-09
+205,Santiago,Medellín,Webcam,1,150000,2026-03-04
+206,Sebastián,Cali,Mouse,5,65000,2026-03-23
+207,Andrés,Cali,Disco SSD,2,280000,2026-07-28
+208,Carlos,Bogotá,Webcam,3,150000,2026-03-02
+209,Valentina,Medellín,Audífonos,5,180000,2026-09-18
+210,Santiago,Medellín,Webcam,8,150000,2026-05-05
+211,Andrés,Cali,Impresora,10,650000,2026-04-08
+212,Sebastián,Cali,Teclado,5,120000,2026-02-05
+213,Santiago,Medellín,Disco SSD,1,280000,2026-05-17
+214,Valentina,Medellín,Audífonos,10,180000,2026-10-28
+215,Camila,Cali,Teclado,9,120000,2026-08-17
+216,Santiago,Medellín,Tablet,9,1200000,2026-10-10
+217,Santiago,Medellín,Tablet,4,1200000,2026-04-07
+218,Camila,Cali,Mouse,1,65000,2026-07-30
+219,Valentina,Medellín,Webcam,7,150000,2026-07-15
+220,Sebastián,Cali,Teclado,1,120000,2026-09-11
+221,Daniel,Bogotá,Memoria USB,2,45000,2026-06-19
+222,Laura,Medellín,Disco SSD,1,280000,2026-08-22
+223,Andrés,Cali,Impresora,2,650000,2026-03-21
+224,Santiago,Medellín,Tablet,2,1200000,2026-07-23
+225,Valentina,Medellín,Disco SSD,6,280000,2026-07-14
+226,Sebastián,Cali,Webcam,1,150000,2026-10-05
+227,Andrés,Cali,Mouse,4,65000,2026-05-28
+228,Andrés,Cali,Impresora,2,650000,2026-02-20
+229,Laura,Medellín,Audífonos,1,180000,2026-01-15
+230,Laura,Medellín,Audífonos,6,180000,2026-07-03
+231,Laura,Medellín,Mouse,7,65000,2026-09-29
+232,Sebastián,Cali,Teclado,3,120000,2026-03-29
+233,Daniel,Bogotá,Impresora,8,650000,2026-05-04
+234,Andrés,Cali,Mouse,5,65000,2026-08-25
+235,Santiago,Medellín,Portátil,5,2500000,2026-08-27
+236,Sebastián,Cali,Teclado,8,120000,2026-02-07
+237,Valentina,Medellín,Audífonos,5,180000,2026-08-06
+238,Santiago,Medellín,Mouse,8,65000,2026-07-16
+239,Carlos,Bogotá,Impresora,6,650000,2026-10-20
+240,Camila,Cali,Audífonos,7,180000,2026-01-12
+241,Laura,Medellín,Memoria USB,10,45000,2026-01-26
+242,Camila,Cali,Audífonos,10,180000,2026-04-28
+243,Laura,Medellín,Mouse,3,65000,2026-05-09
+244,Andrés,Cali,Portátil,8,2500000,2026-06-08
+245,Daniel,Bogotá,Tablet,2,1200000,2026-03-09
+246,Santiago,Medellín,Impresora,4,650000,2026-03-31
+247,Daniel,Bogotá,Tablet,9,1200000,2026-09-29
+248,Laura,Medellín,Audífonos,5,180000,2026-09-04
+249,Camila,Cali,Monitor,2,850000,2026-08-28
+250,Carlos,Bogotá,Impresora,6,650000,2026-10-13
+251,Andrea,Bogotá,Portátil,9,2500000,2026-05-16
+252,Andrea,Bogotá,Tablet,10,1200000,2026-05-15
+253,Valentina,Medellín,Tablet,4,1200000,2026-02-25
+254,Laura,Medellín,Memoria USB,6,45000,2026-10-15
+255,Andrés,Cali,Monitor,5,850000,2026-08-26
+256,Camila,Cali,Monitor,1,850000,2026-03-13
+257,Andrea,Bogotá,Webcam,2,150000,2026-03-01
+258,Daniel,Bogotá,Teclado,8,120000,2026-07-18
+259,Valentina,Medellín,Disco SSD,10,280000,2026-08-03
+260,Sebastián,Cali,Teclado,2,120000,2026-08-01
+261,Valentina,Medellín,Impresora,1,650000,2026-05-24
+262,Camila,Cali,Mouse,8,65000,2026-08-16
+263,Andrea,Bogotá,Monitor,9,850000,2026-07-08
+264,Camila,Cali,Portátil,5,2500000,2026-07-23
+265,Carlos,Bogotá,Webcam,4,150000,2026-02-16
+266,Sebastián,Cali,Memoria USB,1,45000,2026-01-11
+267,Laura,Medellín,Teclado,4,120000,2026-10-17
+268,Daniel,Bogotá,Mouse,4,65000,2026-10-28
+269,Andrea,Bogotá,Teclado,5,120000,2026-01-02
+270,Carlos,Bogotá,Disco SSD,3,280000,2026-05-09
+271,Daniel,Bogotá,Portátil,1,2500000,2026-03-09
+272,Laura,Medellín,Memoria USB,1,45000,2026-06-15
+273,Andrea,Bogotá,Portátil,7,2500000,2026-03-06
+274,Andrés,Cali,Monitor,8,850000,2026-09-01
+275,Valentina,Medellín,Memoria USB,8,45000,2026-02-25
+276,Andrés,Cali,Memoria USB,9,45000,2026-01-23
+277,Santiago,Medellín,Portátil,8,2500000,2026-02-01
+278,Santiago,Medellín,Monitor,8,850000,2026-09-09
+279,Carlos,Bogotá,Tablet,2,1200000,2026-03-17
+280,Andrea,Bogotá,Memoria USB,9,45000,2026-10-27
+281,Camila,Cali,Impresora,5,650000,2026-09-29
+282,Valentina,Medellín,Memoria USB,2,45000,2026-08-09
+283,Andrés,Cali,Disco SSD,7,280000,2026-04-21
+284,Laura,Medellín,Impresora,8,650000,2026-06-23
+285,Santiago,Medellín,Monitor,7,850000,2026-06-10
+286,Valentina,Medellín,Audífonos,3,180000,2026-07-11
+287,Camila,Cali,Monitor,2,850000,2026-02-16
+288,Andrea,Bogotá,Monitor,3,850000,2026-07-10
+289,Andrés,Cali,Memoria USB,9,45000,2026-10-15
+290,Valentina,Medellín,Monitor,6,850000,2026-07-30
+291,Camila,Cali,Portátil,10,2500000,2026-05-28
+292,Santiago,Medellín,Monitor,9,850000,2026-10-23
+293,Carlos,Bogotá,Webcam,2,150000,2026-04-25
+294,Valentina,Medellín,Tablet,5,1200000,2026-02-28
+295,Andrés,Cali,Impresora,10,650000,2026-10-15
+296,Sebastián,Cali,Disco SSD,10,280000,2026-01-14
+297,Sebastián,Cali,Audífonos,3,180000,2026-01-15
+298,Valentina,Medellín,Audífonos,6,180000,2026-06-23
+299,Carlos,Bogotá,Teclado,7,120000,2026-10-17
+300,Carlos,Bogotá,Portátil,9,2500000,2026-02-16
+301,Andrea,Bogotá,Impresora,6,650000,2026-08-21
+302,Andrea,Bogotá,Audífonos,10,180000,2026-06-16
+303,Andrés,Cali,Portátil,3,2500000,2026-03-21
+304,Andrés,Cali,Monitor,8,850000,2026-05-20
+305,Camila,Cali,Webcam,7,150000,2026-08-15
+306,Laura,Medellín,Disco SSD,6,280000,2026-02-28
+307,Laura,Medellín,Audífonos,8,180000,2026-10-31
+308,Sebastián,Cali,Audífonos,4,180000,2026-01-24
+309,Valentina,Medellín,Portátil,4,2500000,2026-01-04
+310,Laura,Medellín,Teclado,5,120000,2026-05-11
+311,Laura,Medellín,Portátil,7,2500000,2026-09-12
+312,Carlos,Bogotá,Impresora,4,650000,2026-09-30
+313,Sebastián,Cali,Tablet,7,1200000,2026-02-06
+314,Andrés,Cali,Impresora,8,650000,2026-01-10
+315,Andrea,Bogotá,Memoria USB,10,45000,2026-08-08
+316,Valentina,Medellín,Impresora,2,650000,2026-05-29
+317,Laura,Medellín,Tablet,10,1200000,2026-03-29
+318,Valentina,Medellín,Tablet,7,1200000,2026-02-15
+319,Carlos,Bogotá,Impresora,7,650000,2026-10-29
+320,Andrés,Cali,Impresora,6,650000,2026-06-08
+321,Andrea,Bogotá,Teclado,9,120000,2026-02-09
+322,Andrés,Cali,Disco SSD,4,280000,2026-09-19
+323,Santiago,Medellín,Teclado,2,120000,2026-05-01
+324,Andrea,Bogotá,Mouse,10,65000,2026-03-30
+325,Daniel,Bogotá,Monitor,8,850000,2026-04-01
+326,Valentina,Medellín,Memoria USB,10,45000,2026-08-18
+327,Sebastián,Cali,Memoria USB,6,45000,2026-06-15
+328,Andrea,Bogotá,Monitor,8,850000,2026-08-29
+329,Camila,Cali,Audífonos,1,180000,2026-10-30
+330,Valentina,Medellín,Monitor,8,850000,2026-06-08
+331,Laura,Medellín,Portátil,5,2500000,2026-07-08
+332,Daniel,Bogotá,Monitor,7,850000,2026-09-17
+333,Valentina,Medellín,Disco SSD,8,280000,2026-01-22
+334,Sebastián,Cali,Mouse,10,65000,2026-06-14
+335,Valentina,Medellín,Teclado,8,120000,2026-02-01
+336,Andrea,Bogotá,Monitor,3,850000,2026-09-16
+337,Carlos,Bogotá,Webcam,9,150000,2026-08-13
+338,Sebastián,Cali,Teclado,6,120000,2026-07-06
+339,Santiago,Medellín,Impresora,10,650000,2026-06-23
+340,Daniel,Bogotá,Tablet,6,1200000,2026-02-03
+341,Daniel,Bogotá,Impresora,5,650000,2026-05-26
+342,Sebastián,Cali,Memoria USB,6,45000,2026-03-18
+343,Daniel,Bogotá,Teclado,5,120000,2026-06-29
+344,Sebastián,Cali,Impresora,10,650000,2026-03-08
+345,Andrés,Cali,Audífonos,7,180000,2026-10-14
+346,Camila,Cali,Teclado,2,120000,2026-09-27
+347,Sebastián,Cali,Impresora,6,650000,2026-09-18
+348,Andrea,Bogotá,Audífonos,4,180000,2026-04-03
+349,Santiago,Medellín,Mouse,3,65000,2026-04-26
+350,Carlos,Bogotá,Audífonos,9,180000,2026-02-21
+351,Sebastián,Cali,Disco SSD,6,280000,2026-01-20
+352,Andrés,Cali,Memoria USB,3,45000,2026-07-12
+353,Carlos,Bogotá,Memoria USB,8,45000,2026-03-26
+354,Andrea,Bogotá,Tablet,8,1200000,2026-05-02
+355,Camila,Cali,Webcam,9,150000,2026-04-30
+356,Andrea,Bogotá,Webcam,6,150000,2026-04-10
+357,Sebastián,Cali,Webcam,5,150000,2026-08-25
+358,Valentina,Medellín,Disco SSD,3,280000,2026-08-03
+359,Daniel,Bogotá,Teclado,1,120000,2026-05-09
+360,Camila,Cali,Tablet,2,1200000,2026-10-11
+361,Sebastián,Cali,Monitor,2,850000,2026-05-26
+362,Andrea,Bogotá,Webcam,3,150000,2026-09-20
+363,Laura,Medellín,Mouse,6,65000,2026-08-19
+364,Andrea,Bogotá,Portátil,9,2500000,2026-07-22
+365,Laura,Medellín,Impresora,6,650000,2026-02-11
+366,Carlos,Bogotá,Tablet,6,1200000,2026-02-20
+367,Carlos,Bogotá,Portátil,8,2500000,2026-05-27
+368,Andrés,Cali,Webcam,10,150000,2026-08-18
+369,Carlos,Bogotá,Portátil,4,2500000,2026-05-12
+370,Daniel,Bogotá,Memoria USB,7,45000,2026-09-28
+371,Andrea,Bogotá,Mouse,2,65000,2026-06-04
+372,Carlos,Bogotá,Impresora,2,650000,2026-08-23
+373,Andrea,Bogotá,Memoria USB,1,45000,2026-10-02
+374,Sebastián,Cali,Memoria USB,3,45000,2026-05-04
+375,Santiago,Medellín,Portátil,4,2500000,2026-06-30
+376,Camila,Cali,Teclado,9,120000,2026-02-13
+377,Laura,Medellín,Disco SSD,9,280000,2026-10-06
+378,Sebastián,Cali,Portátil,8,2500000,2026-07-19
+379,Daniel,Bogotá,Impresora,5,650000,2026-07-11
+380,Andrés,Cali,Tablet,6,1200000,2026-02-04
+381,Daniel,Bogotá,Monitor,6,850000,2026-10-25
+382,Carlos,Bogotá,Tablet,6,1200000,2026-10-07
+383,Andrés,Cali,Webcam,3,150000,2026-09-03
+384,Carlos,Bogotá,Webcam,5,150000,2026-01-19
+385,Carlos,Bogotá,Mouse,6,65000,2026-01-22
+386,Valentina,Medellín,Impresora,8,650000,2026-10-06
+387,Laura,Medellín,Mouse,6,65000,2026-05-27
+388,Daniel,Bogotá,Tablet,2,1200000,2026-05-20
+389,Santiago,Medellín,Impresora,7,650000,2026-08-14
+390,Laura,Medellín,Webcam,6,150000,2026-09-12
+391,Camila,Cali,Monitor,2,850000,2026-08-06
+392,Valentina,Medellín,Teclado,5,120000,2026-10-07
+393,Laura,Medellín,Monitor,5,850000,2026-06-17
+394,Santiago,Medellín,Memoria USB,3,45000,2026-08-07
+395,Camila,Cali,Tablet,1,1200000,2026-08-17
+396,Camila,Cali,Memoria USB,5,45000,2026-08-11
+397,Andrés,Cali,Monitor,6,850000,2026-07-27
+398,Sebastián,Cali,Teclado,3,120000,2026-01-16
+399,Sebastián,Cali,Webcam,3,150000,2026-01-18
+400,Carlos,Bogotá,Tablet,7,1200000,2026-07-05
+401,Andrés,Cali,Memoria USB,8,45000,2026-03-20
+402,Santiago,Medellín,Webcam,10,150000,2026-02-09
+403,Daniel,Bogotá,Tablet,6,1200000,2026-07-23
+404,Camila,Cali,Mouse,1,65000,2026-02-28
+405,Andrés,Cali,Webcam,7,150000,2026-09-23
+406,Andrés,Cali,Audífonos,8,180000,2026-05-14
+407,Daniel,Bogotá,Audífonos,4,180000,2026-09-09
+408,Carlos,Bogotá,Monitor,3,850000,2026-08-20
+409,Camila,Cali,Monitor,6,850000,2026-06-13
+410,Andrés,Cali,Disco SSD,5,280000,2026-10-05
+411,Laura,Medellín,Teclado,9,120000,2026-07-05
+412,Carlos,Bogotá,Mouse,4,65000,2026-03-13
+413,Laura,Medellín,Tablet,10,1200000,2026-10-11
+414,Santiago,Medellín,Disco SSD,10,280000,2026-03-08
+415,Carlos,Bogotá,Audífonos,8,180000,2026-07-23
+416,Camila,Cali,Impresora,2,650000,2026-10-22
+417,Andrea,Bogotá,Monitor,8,850000,2026-08-19
+418,Sebastián,Cali,Tablet,9,1200000,2026-03-07
+419,Sebastián,Cali,Teclado,7,120000,2026-03-08
+420,Andrés,Cali,Monitor,3,850000,2026-09-23
+421,Laura,Medellín,Teclado,4,120000,2026-06-15
+422,Valentina,Medellín,Audífonos,5,180000,2026-02-10
+423,Daniel,Bogotá,Disco SSD,3,280000,2026-05-21
+424,Camila,Cali,Memoria USB,2,45000,2026-10-01
+425,Sebastián,Cali,Teclado,10,120000,2026-10-31
+426,Carlos,Bogotá,Memoria USB,10,45000,2026-06-22
+427,Carlos,Bogotá,Monitor,10,850000,2026-01-24
+428,Valentina,Medellín,Mouse,7,65000,2026-10-20
+429,Sebastián,Cali,Portátil,9,2500000,2026-09-12
+430,Valentina,Medellín,Audífonos,4,180000,2026-09-05
+431,Camila,Cali,Audífonos,2,180000,2026-08-21
+432,Andrés,Cali,Teclado,7,120000,2026-08-14
+433,Santiago,Medellín,Mouse,10,65000,2026-06-24
+434,Andrea,Bogotá,Tablet,7,1200000,2026-06-26
+435,Andrea,Bogotá,Disco SSD,2,280000,2026-10-15
+436,Laura,Medellín,Webcam,5,150000,2026-03-04
+437,Laura,Medellín,Teclado,1,120000,2026-02-19
+438,Santiago,Medellín,Memoria USB,4,45000,2026-08-03
+439,Andrea,Bogotá,Memoria USB,4,45000,2026-06-10
+440,Andrea,Bogotá,Disco SSD,8,280000,2026-08-28
+441,Santiago,Medellín,Portátil,7,2500000,2026-02-16
+442,Camila,Cali,Mouse,10,65000,2026-04-21
+443,Laura,Medellín,Portátil,8,2500000,2026-05-25
+444,Sebastián,Cali,Webcam,9,150000,2026-05-27
+445,Carlos,Bogotá,Impresora,5,650000,2026-03-10
+446,Camila,Cali,Impresora,1,650000,2026-07-07
+447,Laura,Medellín,Memoria USB,4,45000,2026-10-15
+448,Valentina,Medellín,Audífonos,7,180000,2026-02-07
+449,Camila,Cali,Disco SSD,10,280000,2026-05-24
+450,Sebastián,Cali,Monitor,2,850000,2026-03-07
+451,Santiago,Medellín,Tablet,6,1200000,2026-10-13
+452,Carlos,Bogotá,Memoria USB,7,45000,2026-09-18
+453,Andrés,Cali,Portátil,3,2500000,2026-01-20
+454,Camila,Cali,Webcam,8,150000,2026-09-23
+455,Daniel,Bogotá,Disco SSD,6,280000,2026-03-13
+456,Camila,Cali,Teclado,10,120000,2026-07-21
+457,Camila,Cali,Memoria USB,9,45000,2026-06-22
+458,Sebastián,Cali,Webcam,5,150000,2026-10-16
+459,Laura,Medellín,Tablet,2,1200000,2026-06-19
+460,Valentina,Medellín,Audífonos,10,180000,2026-01-14
+461,Santiago,Medellín,Memoria USB,4,45000,2026-10-23
+462,Andrés,Cali,Memoria USB,3,45000,2026-09-03
+463,Sebastián,Cali,Memoria USB,3,45000,2026-07-14
+464,Andrés,Cali,Portátil,2,2500000,2026-10-21
+465,Carlos,Bogotá,Webcam,7,150000,2026-06-10
+466,Andrea,Bogotá,Mouse,9,65000,2026-07-30
+467,Camila,Cali,Portátil,9,2500000,2026-03-12
+468,Daniel,Bogotá,Tablet,9,1200000,2026-09-02
+469,Santiago,Medellín,Teclado,9,120000,2026-08-24
+470,Valentina,Medellín,Tablet,10,1200000,2026-05-16
+471,Laura,Medellín,Mouse,9,65000,2026-05-23
+472,Laura,Medellín,Audífonos,4,180000,2026-05-28
+473,Sebastián,Cali,Webcam,8,150000,2026-06-12
+474,Valentina,Medellín,Audífonos,2,180000,2026-05-28
+475,Sebastián,Cali,Disco SSD,7,280000,2026-07-14
+476,Laura,Medellín,Audífonos,5,180000,2026-01-22
+477,Andrés,Cali,Tablet,5,1200000,2026-08-15
+478,Camila,Cali,Mouse,9,65000,2026-04-14
+479,Valentina,Medellín,Audífonos,2,180000,2026-03-12
+480,Sebastián,Cali,Memoria USB,4,45000,2026-05-03
+481,Daniel,Bogotá,Disco SSD,4,280000,2026-04-26
+482,Carlos,Bogotá,Impresora,8,650000,2026-06-19
+483,Daniel,Bogotá,Teclado,9,120000,2026-01-03
+484,Andrea,Bogotá,Webcam,4,150000,2026-09-02
+485,Santiago,Medellín,Audífonos,2,180000,2026-01-31
+486,Sebastián,Cali,Mouse,1,65000,2026-10-01
+487,Andrea,Bogotá,Teclado,7,120000,2026-01-19
+488,Laura,Medellín,Audífonos,1,180000,2026-01-20
+489,Valentina,Medellín,Memoria USB,6,45000,2026-02-24
+490,Santiago,Medellín,Disco SSD,8,280000,2026-09-26
+491,Daniel,Bogotá,Webcam,4,150000,2026-05-20
+492,Andrea,Bogotá,Teclado,5,120000,2026-08-23
+493,Andrés,Cali,Portátil,5,2500000,2026-06-22
+494,Sebastián,Cali,Mouse,10,65000,2026-03-31
+495,Camila,Cali,Impresora,6,650000,2026-09-21
+496,Andrea,Bogotá,Monitor,3,850000,2026-04-05
+497,Santiago,Medellín,Mouse,5,65000,2026-01-04
+498,Laura,Medellín,Webcam,6,150000,2026-05-17
+499,Valentina,Medellín,Memoria USB,5,45000,2026-01-06
+500,Camila,Cali,Mouse,2,65000,2026-02-01
+501,Santiago,Medellín,Teclado,9,120000,2026-07-27
+502,Camila,Cali,Monitor,6,850000,2026-06-01
+503,Andrés,Cali,Mouse,8,65000,2026-03-10
+504,Andrea,Bogotá,Memoria USB,7,45000,2026-07-11
+505,Sebastián,Cali,Webcam,4,150000,2026-10-03
+506,Daniel,Bogotá,Memoria USB,9,45000,2026-02-11
+507,Valentina,Medellín,Tablet,10,1200000,2026-02-09
+508,Carlos,Bogotá,Disco SSD,4,280000,2026-09-16
+509,Sebastián,Cali,Teclado,6,120000,2026-03-26
+510,Camila,Cali,Monitor,10,850000,2026-04-16
+511,Laura,Medellín,Disco SSD,1,280000,2026-08-17
+512,Laura,Medellín,Disco SSD,8,280000,2026-08-01
+513,Andrés,Cali,Disco SSD,5,280000,2026-08-25
+514,Andrés,Cali,Impresora,1,650000,2026-05-11
+515,Andrés,Cali,Memoria USB,1,45000,2026-02-07
+516,Santiago,Medellín,Monitor,1,850000,2026-10-05
+517,Andrea,Bogotá,Portátil,7,2500000,2026-05-27
+518,Carlos,Bogotá,Impresora,7,650000,2026-07-11
+519,Santiago,Medellín,Impresora,9,650000,2026-02-11
+520,Daniel,Bogotá,Tablet,3,1200000,2026-03-02
+521,Camila,Cali,Disco SSD,4,280000,2026-03-07
+522,Carlos,Bogotá,Audífonos,9,180000,2026-08-26
+523,Valentina,Medellín,Impresora,4,650000,2026-04-28
+524,Santiago,Medellín,Teclado,4,120000,2026-05-22
+525,Andrés,Cali,Portátil,10,2500000,2026-08-03
+526,Carlos,Bogotá,Mouse,2,65000,2026-02-04
+527,Andrés,Cali,Webcam,4,150000,2026-01-25
+528,Andrés,Cali,Impresora,4,650000,2026-08-13
+529,Andrés,Cali,Portátil,9,2500000,2026-03-13
+530,Laura,Medellín,Memoria USB,10,45000,2026-06-13
+531,Sebastián,Cali,Tablet,5,1200000,2026-05-02
+532,Daniel,Bogotá,Disco SSD,7,280000,2026-04-24
+533,Santiago,Medellín,Portátil,10,2500000,2026-10-13
+534,Andrés,Cali,Impresora,8,650000,2026-10-12
+535,Andrea,Bogotá,Impresora,6,650000,2026-09-26
+536,Camila,Cali,Impresora,5,650000,2026-03-18
+537,Laura,Medellín,Disco SSD,4,280000,2026-08-31
+538,Andrea,Bogotá,Teclado,1,120000,2026-08-26
+539,Camila,Cali,Impresora,9,650000,2026-10-13
+540,Andrea,Bogotá,Mouse,4,65000,2026-05-11
+541,Valentina,Medellín,Monitor,6,850000,2026-08-19
+542,Daniel,Bogotá,Mouse,5,65000,2026-01-27
+543,Valentina,Medellín,Memoria USB,2,45000,2026-01-21
+544,Daniel,Bogotá,Disco SSD,8,280000,2026-04-22
+545,Andrea,Bogotá,Audífonos,4,180000,2026-01-08
+546,Daniel,Bogotá,Monitor,4,850000,2026-09-03
+547,Sebastián,Cali,Mouse,4,65000,2026-07-23
+548,Camila,Cali,Audífonos,8,180000,2026-07-14
+549,Sebastián,Cali,Tablet,5,1200000,2026-06-07
+550,Valentina,Medellín,Webcam,2,150000,2026-08-27
+551,Camila,Cali,Tablet,6,1200000,2026-04-15
+552,Santiago,Medellín,Portátil,4,2500000,2026-10-16
+553,Andrés,Cali,Portátil,9,2500000,2026-05-14
+554,Sebastián,Cali,Impresora,3,650000,2026-06-01
+555,Andrea,Bogotá,Mouse,10,65000,2026-07-14
+556,Andrea,Bogotá,Disco SSD,5,280000,2026-06-22
+557,Valentina,Medellín,Webcam,3,150000,2026-08-24
+558,Camila,Cali,Teclado,9,120000,2026-03-13
+559,Laura,Medellín,Disco SSD,9,280000,2026-01-31
+560,Carlos,Bogotá,Portátil,7,2500000,2026-01-04
+561,Daniel,Bogotá,Mouse,3,65000,2026-02-04
+562,Carlos,Bogotá,Disco SSD,6,280000,2026-08-22
+563,Daniel,Bogotá,Memoria USB,8,45000,2026-09-05
+564,Carlos,Bogotá,Disco SSD,7,280000,2026-10-10
+565,Carlos,Bogotá,Disco SSD,9,280000,2026-05-21
+566,Laura,Medellín,Disco SSD,3,280000,2026-08-09
+567,Carlos,Bogotá,Disco SSD,4,280000,2026-03-18
+568,Daniel,Bogotá,Disco SSD,6,280000,2026-05-10
+569,Santiago,Medellín,Monitor,7,850000,2026-07-11
+570,Valentina,Medellín,Mouse,5,65000,2026-04-26
+571,Andrés,Cali,Portátil,7,2500000,2026-02-17
+572,Santiago,Medellín,Disco SSD,1,280000,2026-09-01
+573,Andrés,Cali,Teclado,8,120000,2026-02-12
+574,Valentina,Medellín,Tablet,2,1200000,2026-10-17
+575,Andrés,Cali,Mouse,10,65000,2026-04-19
+576,Santiago,Medellín,Portátil,5,2500000,2026-02-08
+577,Sebastián,Cali,Portátil,6,2500000,2026-04-02
+578,Carlos,Bogotá,Memoria USB,7,45000,2026-03-15
+579,Andrea,Bogotá,Teclado,4,120000,2026-10-16
+580,Camila,Cali,Disco SSD,7,280000,2026-06-19
+581,Andrés,Cali,Monitor,6,850000,2026-09-14
+582,Carlos,Bogotá,Impresora,2,650000,2026-04-29
+583,Valentina,Medellín,Memoria USB,6,45000,2026-07-23
+584,Daniel,Bogotá,Audífonos,8,180000,2026-08-19
+585,Andrea,Bogotá,Disco SSD,7,280000,2026-07-12
+586,Daniel,Bogotá,Memoria USB,2,45000,2026-07-14
+587,Camila,Cali,Mouse,2,65000,2026-02-07
+588,Laura,Medellín,Impresora,7,650000,2026-03-20
+589,Santiago,Medellín,Monitor,1,850000,2026-02-16
+590,Santiago,Medellín,Tablet,2,1200000,2026-05-19
+591,Carlos,Bogotá,Teclado,8,120000,2026-08-09
+592,Sebastián,Cali,Disco SSD,2,280000,2026-07-28
+593,Carlos,Bogotá,Tablet,2,1200000,2026-10-11
+594,Sebastián,Cali,Tablet,1,1200000,2026-07-17
+595,Santiago,Medellín,Impresora,9,650000,2026-02-13
+596,Daniel,Bogotá,Disco SSD,7,280000,2026-03-28
+597,Carlos,Bogotá,Audífonos,5,180000,2026-06-04
+598,Laura,Medellín,Monitor,7,850000,2026-03-27
+599,Santiago,Medellín,Audífonos,2,180000,2026-09-05
+600,Santiago,Medellín,Mouse,10,65000,2026-09-11
+601,Andrés,Cali,Webcam,3,150000,2026-02-24
+602,Laura,Medellín,Impresora,10,650000,2026-06-20
+603,Santiago,Medellín,Webcam,7,150000,2026-06-21
+604,Sebastián,Cali,Teclado,6,120000,2026-06-03
+605,Sebastián,Cali,Mouse,6,65000,2026-09-03
+606,Andrea,Bogotá,Tablet,8,1200000,2026-05-30
+607,Andrés,Cali,Tablet,5,1200000,2026-07-12
+608,Santiago,Medellín,Monitor,4,850000,2026-10-16
+609,Sebastián,Cali,Teclado,1,120000,2026-10-09
+610,Camila,Cali,Mouse,5,65000,2026-08-13
+611,Andrés,Cali,Impresora,3,650000,2026-09-13
+612,Camila,Cali,Mouse,3,65000,2026-05-10
+613,Camila,Cali,Impresora,8,650000,2026-02-07
+614,Camila,Cali,Memoria USB,9,45000,2026-07-25
+615,Sebastián,Cali,Impresora,1,650000,2026-10-06
+616,Valentina,Medellín,Disco SSD,2,280000,2026-02-13
+617,Daniel,Bogotá,Tablet,10,1200000,2026-03-27
+618,Daniel,Bogotá,Impresora,7,650000,2026-06-19
+619,Carlos,Bogotá,Monitor,4,850000,2026-05-13
+620,Sebastián,Cali,Disco SSD,10,280000,2026-10-13
+621,Sebastián,Cali,Mouse,6,65000,2026-08-17
+622,Santiago,Medellín,Memoria USB,3,45000,2026-09-14
+623,Laura,Medellín,Webcam,5,150000,2026-02-23
+624,Laura,Medellín,Monitor,6,850000,2026-03-14
+625,Santiago,Medellín,Webcam,9,150000,2026-04-16
+626,Santiago,Medellín,Webcam,8,150000,2026-02-19
+627,Sebastián,Cali,Webcam,2,150000,2026-06-13
+628,Laura,Medellín,Monitor,6,850000,2026-01-12
+629,Andrés,Cali,Teclado,9,120000,2026-05-05
+630,Daniel,Bogotá,Teclado,9,120000,2026-06-19
+631,Santiago,Medellín,Mouse,3,65000,2026-07-27
+632,Daniel,Bogotá,Impresora,1,650000,2026-07-22
+633,Sebastián,Cali,Mouse,10,65000,2026-08-19
+634,Santiago,Medellín,Portátil,4,2500000,2026-04-20
+635,Valentina,Medellín,Monitor,2,850000,2026-10-23
+636,Andrés,Cali,Tablet,4,1200000,2026-06-16
+637,Laura,Medellín,Audífonos,9,180000,2026-09-08
+638,Camila,Cali,Memoria USB,10,45000,2026-07-18
+639,Valentina,Medellín,Monitor,6,850000,2026-06-28
+640,Valentina,Medellín,Teclado,10,120000,2026-06-02
+641,Andrés,Cali,Teclado,2,120000,2026-06-10
+642,Andrea,Bogotá,Monitor,6,850000,2026-04-04
+643,Andrés,Cali,Disco SSD,7,280000,2026-07-18
+644,Andrés,Cali,Memoria USB,7,45000,2026-07-16
+645,Andrea,Bogotá,Disco SSD,9,280000,2026-03-30
+646,Andrea,Bogotá,Audífonos,3,180000,2026-03-13
+647,Santiago,Medellín,Memoria USB,6,45000,2026-01-28
+648,Andrea,Bogotá,Teclado,7,120000,2026-04-10
+649,Sebastián,Cali,Webcam,8,150000,2026-07-29
+650,Valentina,Medellín,Webcam,3,150000,2026-09-08
+651,Daniel,Bogotá,Portátil,5,2500000,2026-04-23
+652,Andrea,Bogotá,Mouse,5,65000,2026-10-03
+653,Andrea,Bogotá,Memoria USB,9,45000,2026-09-11
+654,Andrés,Cali,Memoria USB,5,45000,2026-02-28
+655,Camila,Cali,Disco SSD,8,280000,2026-01-22
+656,Andrés,Cali,Impresora,4,650000,2026-02-22
+657,Laura,Medellín,Webcam,6,150000,2026-05-15
+658,Andrea,Bogotá,Monitor,4,850000,2026-05-02
+659,Sebastián,Cali,Tablet,3,1200000,2026-08-08
+660,Andrés,Cali,Mouse,1,65000,2026-04-16
+661,Camila,Cali,Disco SSD,10,280000,2026-05-24
+662,Andrés,Cali,Tablet,5,1200000,2026-05-30
+663,Camila,Cali,Disco SSD,3,280000,2026-02-18
+664,Laura,Medellín,Audífonos,3,180000,2026-03-06
+665,Carlos,Bogotá,Tablet,7,1200000,2026-05-07
+666,Laura,Medellín,Memoria USB,7,45000,2026-05-18
+667,Santiago,Medellín,Monitor,7,850000,2026-02-17
+668,Sebastián,Cali,Audífonos,8,180000,2026-07-08
+669,Santiago,Medellín,Memoria USB,2,45000,2026-01-02
+670,Camila,Cali,Tablet,9,1200000,2026-02-02
+671,Laura,Medellín,Impresora,8,650000,2026-04-19
+672,Santiago,Medellín,Audífonos,9,180000,2026-06-22
+673,Andrés,Cali,Memoria USB,6,45000,2026-09-06
+674,Andrés,Cali,Portátil,8,2500000,2026-02-20
+675,Carlos,Bogotá,Teclado,8,120000,2026-08-14
+676,Andrea,Bogotá,Mouse,5,65000,2026-03-09
+677,Andrea,Bogotá,Monitor,5,850000,2026-07-04
+678,Andrea,Bogotá,Teclado,7,120000,2026-01-27
+679,Camila,Cali,Mouse,2,65000,2026-08-08
+680,Andrés,Cali,Portátil,8,2500000,2026-04-20
+681,Carlos,Bogotá,Memoria USB,9,45000,2026-04-26
+682,Camila,Cali,Portátil,6,2500000,2026-01-05
+683,Andrea,Bogotá,Teclado,2,120000,2026-09-02
+684,Andrea,Bogotá,Monitor,2,850000,2026-02-22
+685,Santiago,Medellín,Audífonos,7,180000,2026-03-12
+686,Daniel,Bogotá,Teclado,9,120000,2026-02-05
+687,Andrés,Cali,Memoria USB,8,45000,2026-03-26
+688,Valentina,Medellín,Mouse,7,65000,2026-03-19
+689,Sebastián,Cali,Webcam,2,150000,2026-04-22
+690,Carlos,Bogotá,Monitor,7,850000,2026-10-29
+691,Santiago,Medellín,Tablet,4,1200000,2026-03-13
+692,Valentina,Medellín,Monitor,9,850000,2026-05-08
+693,Sebastián,Cali,Memoria USB,1,45000,2026-05-26
+694,Camila,Cali,Mouse,10,65000,2026-09-23
+695,Andrés,Cali,Impresora,1,650000,2026-06-01
+696,Andrea,Bogotá,Impresora,4,650000,2026-02-27
+697,Valentina,Medellín,Memoria USB,9,45000,2026-02-06
+698,Andrea,Bogotá,Tablet,7,1200000,2026-03-09
+699,Camila,Cali,Tablet,3,1200000,2026-10-07
+700,Laura,Medellín,Portátil,2,2500000,2026-10-28
+701,Andrea,Bogotá,Mouse,1,65000,2026-01-21
+702,Valentina,Medellín,Audífonos,7,180000,2026-09-14
+703,Valentina,Medellín,Impresora,9,650000,2026-02-12
+704,Sebastián,Cali,Teclado,2,120000,2026-05-23
+705,Laura,Medellín,Disco SSD,3,280000,2026-04-15
+706,Camila,Cali,Impresora,2,650000,2026-10-28
+707,Valentina,Medellín,Impresora,1,650000,2026-05-03
+708,Carlos,Bogotá,Impresora,8,650000,2026-03-01
+709,Sebastián,Cali,Portátil,3,2500000,2026-06-08
+710,Carlos,Bogotá,Teclado,3,120000,2026-01-06
+711,Santiago,Medellín,Disco SSD,5,280000,2026-09-22
+712,Andrea,Bogotá,Teclado,2,120000,2026-05-18
+713,Andrea,Bogotá,Impresora,9,650000,2026-05-20
+714,Andrea,Bogotá,Memoria USB,8,45000,2026-02-09
+715,Valentina,Medellín,Tablet,8,1200000,2026-01-29
+716,Andrés,Cali,Tablet,5,1200000,2026-03-22
+717,Daniel,Bogotá,Monitor,9,850000,2026-04-27
+718,Carlos,Bogotá,Portátil,1,2500000,2026-05-06
+719,Santiago,Medellín,Impresora,3,650000,2026-03-18
+720,Daniel,Bogotá,Impresora,6,650000,2026-04-25
+721,Andrea,Bogotá,Tablet,2,1200000,2026-05-19
+722,Camila,Cali,Monitor,1,850000,2026-09-15
+723,Carlos,Bogotá,Disco SSD,7,280000,2026-01-24
+724,Andrea,Bogotá,Audífonos,6,180000,2026-06-09
+725,Daniel,Bogotá,Webcam,6,150000,2026-01-05
+726,Andrea,Bogotá,Memoria USB,10,45000,2026-06-05
+727,Andrea,Bogotá,Tablet,8,1200000,2026-10-30
+728,Daniel,Bogotá,Disco SSD,3,280000,2026-05-06
+729,Andrea,Bogotá,Portátil,9,2500000,2026-04-30
+730,Valentina,Medellín,Portátil,1,2500000,2026-06-21
+731,Camila,Cali,Audífonos,4,180000,2026-02-23
+732,Andrés,Cali,Impresora,1,650000,2026-09-09
+733,Daniel,Bogotá,Audífonos,1,180000,2026-02-17
+734,Daniel,Bogotá,Impresora,8,650000,2026-07-10
+735,Andrés,Cali,Memoria USB,9,45000,2026-02-18
+736,Daniel,Bogotá,Impresora,10,650000,2026-02-08
+737,Andrés,Cali,Impresora,4,650000,2026-03-08
+738,Santiago,Medellín,Tablet,6,1200000,2026-07-21
+739,Santiago,Medellín,Audífonos,2,180000,2026-04-30
+740,Carlos,Bogotá,Memoria USB,3,45000,2026-02-25
+741,Carlos,Bogotá,Webcam,6,150000,2026-08-27
+742,Laura,Medellín,Disco SSD,4,280000,2026-07-03
+743,Santiago,Medellín,Webcam,2,150000,2026-05-16
+744,Carlos,Bogotá,Audífonos,4,180000,2026-01-21
+745,Laura,Medellín,Monitor,6,850000,2026-05-08
+746,Valentina,Medellín,Portátil,5,2500000,2026-06-03
+747,Carlos,Bogotá,Impresora,9,650000,2026-08-20
+748,Sebastián,Cali,Mouse,8,65000,2026-02-18
+749,Carlos,Bogotá,Monitor,1,850000,2026-01-07
+750,Carlos,Bogotá,Mouse,6,65000,2026-07-25
+751,Sebastián,Cali,Monitor,10,850000,2026-10-26
+752,Laura,Medellín,Portátil,4,2500000,2026-02-03
+753,Camila,Cali,Teclado,6,120000,2026-02-17
+754,Carlos,Bogotá,Webcam,3,150000,2026-01-26
+755,Camila,Cali,Impresora,1,650000,2026-09-12
+756,Valentina,Medellín,Impresora,6,650000,2026-03-30
+757,Carlos,Bogotá,Audífonos,8,180000,2026-05-24
+758,Carlos,Bogotá,Memoria USB,5,45000,2026-05-06
+759,Santiago,Medellín,Disco SSD,1,280000,2026-09-03
+760,Andrea,Bogotá,Impresora,7,650000,2026-03-12
+761,Daniel,Bogotá,Disco SSD,9,280000,2026-05-08
+762,Andrea,Bogotá,Tablet,9,1200000,2026-09-03
+763,Santiago,Medellín,Memoria USB,6,45000,2026-09-15
+764,Santiago,Medellín,Teclado,6,120000,2026-01-14
+765,Andrés,Cali,Portátil,1,2500000,2026-05-24
+766,Valentina,Medellín,Tablet,4,1200000,2026-10-27
+767,Carlos,Bogotá,Mouse,5,65000,2026-05-04
+768,Sebastián,Cali,Portátil,10,2500000,2026-04-23
+769,Santiago,Medellín,Teclado,4,120000,2026-04-01
+770,Camila,Cali,Tablet,1,1200000,2026-10-30
+771,Sebastián,Cali,Tablet,10,1200000,2026-10-18
+772,Daniel,Bogotá,Mouse,9,65000,2026-09-10
+773,Laura,Medellín,Webcam,2,150000,2026-01-20
+774,Carlos,Bogotá,Memoria USB,1,45000,2026-04-23
+775,Camila,Cali,Portátil,10,2500000,2026-06-19
+776,Carlos,Bogotá,Tablet,6,1200000,2026-04-01
+777,Carlos,Bogotá,Teclado,3,120000,2026-10-28
+778,Daniel,Bogotá,Tablet,6,1200000,2026-02-07
+779,Sebastián,Cali,Impresora,2,650000,2026-10-28
+780,Santiago,Medellín,Tablet,3,1200000,2026-03-11
+781,Camila,Cali,Webcam,3,150000,2026-06-12
+782,Sebastián,Cali,Memoria USB,4,45000,2026-07-02
+783,Sebastián,Cali,Teclado,5,120000,2026-07-13
+784,Sebastián,Cali,Audífonos,3,180000,2026-03-07
+785,Andrés,Cali,Memoria USB,10,45000,2026-07-20
+786,Carlos,Bogotá,Memoria USB,10,45000,2026-06-12
+787,Daniel,Bogotá,Memoria USB,8,45000,2026-02-23
+788,Andrea,Bogotá,Monitor,6,850000,2026-05-02
+789,Laura,Medellín,Monitor,8,850000,2026-06-21
+790,Andrea,Bogotá,Mouse,2,65000,2026-05-08
+791,Santiago,Medellín,Monitor,1,850000,2026-01-01
+792,Santiago,Medellín,Impresora,7,650000,2026-03-27
+793,Santiago,Medellín,Tablet,7,1200000,2026-10-07
+794,Andrea,Bogotá,Memoria USB,3,45000,2026-04-26
+795,Laura,Medellín,Portátil,1,2500000,2026-05-31
+796,Santiago,Medellín,Monitor,6,850000,2026-02-07
+797,Andrea,Bogotá,Teclado,9,120000,2026-02-08
+798,Andrea,Bogotá,Memoria USB,1,45000,2026-09-05
+799,Valentina,Medellín,Teclado,3,120000,2026-08-11
+800,Carlos,Bogotá,Tablet,4,1200000,2026-04-16
+801,Valentina,Medellín,Disco SSD,5,280000,2026-10-04
+802,Camila,Cali,Audífonos,2,180000,2026-05-02
+803,Andrea,Bogotá,Memoria USB,8,45000,2026-10-09
+804,Carlos,Bogotá,Tablet,7,1200000,2026-01-02
+805,Andrea,Bogotá,Memoria USB,4,45000,2026-09-03
+806,Carlos,Bogotá,Mouse,5,65000,2026-03-29
+807,Andrea,Bogotá,Monitor,7,850000,2026-06-07
+808,Santiago,Medellín,Audífonos,9,180000,2026-02-16
+809,Laura,Medellín,Tablet,6,1200000,2026-07-15
+810,Andrea,Bogotá,Portátil,8,2500000,2026-05-15
+811,Santiago,Medellín,Mouse,10,65000,2026-05-18
+812,Carlos,Bogotá,Monitor,6,850000,2026-02-13
+813,Camila,Cali,Memoria USB,9,45000,2026-04-27
+814,Andrea,Bogotá,Disco SSD,9,280000,2026-08-03
+815,Camila,Cali,Memoria USB,8,45000,2026-05-01
+816,Laura,Medellín,Impresora,9,650000,2026-01-18
+817,Sebastián,Cali,Memoria USB,2,45000,2026-03-17
+818,Laura,Medellín,Teclado,4,120000,2026-04-19
+819,Carlos,Bogotá,Impresora,7,650000,2026-02-10
+820,Daniel,Bogotá,Teclado,6,120000,2026-05-13
+821,Andrés,Cali,Monitor,9,850000,2026-07-18
+822,Valentina,Medellín,Tablet,9,1200000,2026-05-22
+823,Laura,Medellín,Memoria USB,9,45000,2026-10-28
+824,Laura,Medellín,Impresora,3,650000,2026-03-18
+825,Sebastián,Cali,Memoria USB,2,45000,2026-02-21
+826,Andrés,Cali,Audífonos,6,180000,2026-10-02
+827,Santiago,Medellín,Impresora,10,650000,2026-09-06
+828,Camila,Cali,Portátil,5,2500000,2026-03-30
+829,Laura,Medellín,Memoria USB,1,45000,2026-07-25
+830,Santiago,Medellín,Mouse,8,65000,2026-01-26
+831,Santiago,Medellín,Portátil,5,2500000,2026-06-22
+832,Santiago,Medellín,Webcam,4,150000,2026-02-20
+833,Andrea,Bogotá,Webcam,5,150000,2026-06-14
+834,Camila,Cali,Memoria USB,4,45000,2026-02-15
+835,Laura,Medellín,Impresora,9,650000,2026-09-06
+836,Laura,Medellín,Disco SSD,2,280000,2026-03-23
+837,Valentina,Medellín,Disco SSD,3,280000,2026-07-26
+838,Sebastián,Cali,Portátil,4,2500000,2026-03-30
+839,Carlos,Bogotá,Mouse,8,65000,2026-01-17
+840,Andrea,Bogotá,Mouse,6,65000,2026-05-21
+841,Valentina,Medellín,Impresora,1,650000,2026-03-05
+842,Andrea,Bogotá,Webcam,3,150000,2026-08-17
+843,Valentina,Medellín,Disco SSD,6,280000,2026-06-29
+844,Andrea,Bogotá,Monitor,1,850000,2026-05-26
+845,Laura,Medellín,Teclado,4,120000,2026-10-20
+846,Daniel,Bogotá,Mouse,5,65000,2026-04-16
+847,Camila,Cali,Disco SSD,1,280000,2026-01-11
+848,Laura,Medellín,Teclado,4,120000,2026-01-05
+849,Valentina,Medellín,Audífonos,7,180000,2026-05-21
+850,Santiago,Medellín,Webcam,4,150000,2026-05-10
+851,Santiago,Medellín,Disco SSD,10,280000,2026-07-23
+852,Carlos,Bogotá,Disco SSD,9,280000,2026-07-11
+853,Sebastián,Cali,Memoria USB,5,45000,2026-05-25
+854,Andrés,Cali,Webcam,6,150000,2026-02-02
+855,Valentina,Medellín,Tablet,5,1200000,2026-05-22
+856,Sebastián,Cali,Audífonos,3,180000,2026-04-07
+857,Andrés,Cali,Portátil,6,2500000,2026-07-26
+858,Andrés,Cali,Portátil,5,2500000,2026-09-12
+859,Santiago,Medellín,Impresora,1,650000,2026-07-18
+860,Sebastián,Cali,Memoria USB,6,45000,2026-04-08
+861,Sebastián,Cali,Mouse,8,65000,2026-10-01
+862,Camila,Cali,Disco SSD,3,280000,2026-06-03
+863,Sebastián,Cali,Teclado,2,120000,2026-05-31
+864,Laura,Medellín,Audífonos,3,180000,2026-10-14
+865,Camila,Cali,Monitor,6,850000,2026-04-24
+866,Daniel,Bogotá,Audífonos,6,180000,2026-08-04
+867,Santiago,Medellín,Memoria USB,8,45000,2026-05-31
+868,Andrea,Bogotá,Portátil,10,2500000,2026-10-26
+869,Andrés,Cali,Webcam,9,150000,2026-04-10
+870,Daniel,Bogotá,Impresora,5,650000,2026-09-29
+871,Laura,Medellín,Teclado,4,120000,2026-03-12
+872,Santiago,Medellín,Memoria USB,3,45000,2026-08-23
+873,Valentina,Medellín,Teclado,8,120000,2026-02-11
+874,Valentina,Medellín,Teclado,1,120000,2026-06-10
+875,Andrea,Bogotá,Audífonos,3,180000,2026-04-18
+876,Andrés,Cali,Webcam,3,150000,2026-02-15
+877,Camila,Cali,Impresora,7,650000,2026-07-26
+878,Santiago,Medellín,Portátil,9,2500000,2026-01-20
+879,Daniel,Bogotá,Tablet,6,1200000,2026-01-08
+880,Andrés,Cali,Portátil,4,2500000,2026-01-03
+881,Daniel,Bogotá,Tablet,3,1200000,2026-06-09
+882,Andrea,Bogotá,Disco SSD,5,280000,2026-10-29
+883,Carlos,Bogotá,Portátil,5,2500000,2026-06-02
+884,Valentina,Medellín,Disco SSD,6,280000,2026-09-26
+885,Valentina,Medellín,Teclado,8,120000,2026-06-25
+886,Laura,Medellín,Teclado,1,120000,2026-07-26
+887,Carlos,Bogotá,Teclado,1,120000,2026-04-19
+888,Sebastián,Cali,Teclado,6,120000,2026-03-05
+889,Sebastián,Cali,Portátil,5,2500000,2026-07-12
+890,Sebastián,Cali,Portátil,2,2500000,2026-01-25
+891,Andrés,Cali,Portátil,7,2500000,2026-03-01
+892,Santiago,Medellín,Monitor,5,850000,2026-10-08
+893,Valentina,Medellín,Teclado,1,120000,2026-04-16
+894,Santiago,Medellín,Monitor,5,850000,2026-09-24
+895,Sebastián,Cali,Teclado,2,120000,2026-08-03
+896,Sebastián,Cali,Memoria USB,5,45000,2026-03-02
+897,Carlos,Bogotá,Webcam,10,150000,2026-04-12
+898,Andrea,Bogotá,Disco SSD,6,280000,2026-04-14
+899,Camila,Cali,Audífonos,1,180000,2026-03-24
+900,Camila,Cali,Mouse,6,65000,2026-09-04
+901,Carlos,Bogotá,Portátil,2,2500000,2026-02-15
+902,Sebastián,Cali,Webcam,2,150000,2026-03-18
+903,Andrés,Cali,Monitor,4,850000,2026-05-12
+904,Santiago,Medellín,Audífonos,1,180000,2026-08-26
+905,Carlos,Bogotá,Portátil,6,2500000,2026-05-29
+906,Camila,Cali,Impresora,2,650000,2026-03-01
+907,Carlos,Bogotá,Teclado,6,120000,2026-03-29
+908,Santiago,Medellín,Memoria USB,2,45000,2026-05-18
+909,Santiago,Medellín,Teclado,7,120000,2026-02-28
+910,Santiago,Medellín,Audífonos,8,180000,2026-07-17
+911,Valentina,Medellín,Teclado,3,120000,2026-02-27
+912,Sebastián,Cali,Portátil,2,2500000,2026-03-23
+913,Valentina,Medellín,Webcam,8,150000,2026-10-19
+914,Daniel,Bogotá,Impresora,10,650000,2026-07-03
+915,Daniel,Bogotá,Teclado,8,120000,2026-09-05
+916,Andrea,Bogotá,Webcam,2,150000,2026-01-24
+917,Valentina,Medellín,Tablet,9,1200000,2026-01-07
+918,Sebastián,Cali,Memoria USB,6,45000,2026-04-25
+919,Sebastián,Cali,Memoria USB,7,45000,2026-02-18
+920,Sebastián,Cali,Mouse,6,65000,2026-09-04
+921,Sebastián,Cali,Impresora,9,650000,2026-03-18
+922,Andrés,Cali,Portátil,9,2500000,2026-03-22
+923,Santiago,Medellín,Teclado,8,120000,2026-02-08
+924,Laura,Medellín,Tablet,1,1200000,2026-05-23
+925,Andrés,Cali,Disco SSD,7,280000,2026-07-13
+926,Carlos,Bogotá,Webcam,10,150000,2026-08-16
+927,Laura,Medellín,Webcam,6,150000,2026-08-17
+928,Andrea,Bogotá,Portátil,7,2500000,2026-02-22
+929,Laura,Medellín,Disco SSD,1,280000,2026-10-09
+930,Daniel,Bogotá,Memoria USB,9,45000,2026-06-05
+931,Andrés,Cali,Webcam,6,150000,2026-06-24
+932,Carlos,Bogotá,Webcam,9,150000,2026-06-19
+933,Sebastián,Cali,Webcam,8,150000,2026-07-06
+934,Carlos,Bogotá,Mouse,6,65000,2026-01-02
+935,Valentina,Medellín,Audífonos,9,180000,2026-10-08
+936,Valentina,Medellín,Monitor,3,850000,2026-01-24
+937,Laura,Medellín,Impresora,5,650000,2026-02-24
+938,Andrés,Cali,Mouse,7,65000,2026-03-03
+939,Andrea,Bogotá,Mouse,2,65000,2026-06-23
+940,Laura,Medellín,Memoria USB,8,45000,2026-03-05
+941,Valentina,Medellín,Memoria USB,3,45000,2026-09-16
+942,Laura,Medellín,Disco SSD,9,280000,2026-01-25
+943,Valentina,Medellín,Webcam,3,150000,2026-09-18
+944,Sebastián,Cali,Teclado,2,120000,2026-03-07
+945,Valentina,Medellín,Memoria USB,9,45000,2026-06-14
+946,Santiago,Medellín,Memoria USB,5,45000,2026-05-08
+947,Santiago,Medellín,Audífonos,3,180000,2026-08-20
+948,Andrea,Bogotá,Memoria USB,5,45000,2026-09-20
+949,Sebastián,Cali,Tablet,4,1200000,2026-10-11
+950,Carlos,Bogotá,Memoria USB,6,45000,2026-05-29
+951,Andrés,Cali,Teclado,9,120000,2026-09-15
+952,Sebastián,Cali,Tablet,6,1200000,2026-03-01
+953,Camila,Cali,Memoria USB,7,45000,2026-10-20
+954,Sebastián,Cali,Disco SSD,7,280000,2026-05-27
+955,Daniel,Bogotá,Monitor,7,850000,2026-01-13
+956,Carlos,Bogotá,Portátil,5,2500000,2026-04-13
+957,Andrea,Bogotá,Audífonos,1,180000,2026-03-16
+958,Camila,Cali,Mouse,1,65000,2026-10-05
+959,Santiago,Medellín,Monitor,4,850000,2026-10-15
+960,Sebastián,Cali,Disco SSD,4,280000,2026-07-19
+961,Sebastián,Cali,Audífonos,7,180000,2026-01-25
+962,Santiago,Medellín,Tablet,1,1200000,2026-10-10
+963,Daniel,Bogotá,Audífonos,10,180000,2026-04-14
+964,Laura,Medellín,Tablet,9,1200000,2026-10-29
+965,Sebastián,Cali,Mouse,5,65000,2026-04-10
+966,Laura,Medellín,Monitor,3,850000,2026-04-06
+967,Sebastián,Cali,Monitor,1,850000,2026-07-13
+968,Santiago,Medellín,Disco SSD,3,280000,2026-05-16
+969,Daniel,Bogotá,Audífonos,6,180000,2026-01-03
+970,Valentina,Medellín,Teclado,3,120000,2026-01-21
+971,Valentina,Medellín,Portátil,8,2500000,2026-06-04
+972,Sebastián,Cali,Tablet,6,1200000,2026-02-07
+973,Andrés,Cali,Teclado,2,120000,2026-09-24
+974,Andrés,Cali,Impresora,9,650000,2026-10-06
+975,Laura,Medellín,Tablet,4,1200000,2026-04-24
+976,Camila,Cali,Tablet,5,1200000,2026-07-04
+977,Daniel,Bogotá,Disco SSD,9,280000,2026-09-01
+978,Andrés,Cali,Monitor,8,850000,2026-06-27
+979,Daniel,Bogotá,Memoria USB,1,45000,2026-05-05
+980,Camila,Cali,Impresora,7,650000,2026-02-28
+981,Valentina,Medellín,Audífonos,9,180000,2026-01-13
+982,Valentina,Medellín,Disco SSD,8,280000,2026-08-17
+983,Andrea,Bogotá,Mouse,9,65000,2026-06-14
+984,Carlos,Bogotá,Teclado,9,120000,2026-10-03
+985,Daniel,Bogotá,Monitor,4,850000,2026-04-18
+986,Camila,Cali,Monitor,9,850000,2026-04-16
+987,Sebastián,Cali,Impresora,3,650000,2026-02-06
+988,Andrea,Bogotá,Tablet,2,1200000,2026-01-20
+989,Carlos,Bogotá,Teclado,9,120000,2026-05-09
+990,Daniel,Bogotá,Mouse,7,65000,2026-05-13
+991,Santiago,Medellín,Impresora,6,650000,2026-08-10
+992,Andrea,Bogotá,Monitor,1,850000,2026-10-01
+993,Sebastián,Cali,Memoria USB,10,45000,2026-02-02
+994,Daniel,Bogotá,Monitor,9,850000,2026-07-03
+995,Andrea,Bogotá,Audífonos,5,180000,2026-02-14
+996,Santiago,Medellín,Impresora,8,650000,2026-01-16
+997,Daniel,Bogotá,Mouse,7,65000,2026-03-11
+998,Camila,Cali,Teclado,6,120000,2026-06-02
+999,Daniel,Bogotá,Disco SSD,2,280000,2026-03-14
+1000,Carlos,Bogotá,Memoria USB,9,45000,2026-07-21
