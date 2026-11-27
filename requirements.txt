@@ -1,3 +1,4 @@
 python-dotenv
 pytest
 langchain-mcp-adapters
+langchain-aws
