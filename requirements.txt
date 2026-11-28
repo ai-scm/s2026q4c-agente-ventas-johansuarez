@@ -2,3 +2,4 @@ python-dotenv
 pytest
 langchain-mcp-adapters
 langchain-aws
+langchain>=1.0,<2.0
