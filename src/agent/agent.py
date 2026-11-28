@@ -4,16 +4,35 @@ from src.agent.model import create_model
 from src.agent.prompts import SALES_AGENT_SYSTEM_PROMPT
 from src.connectors.mcp_client import get_mcp_tools
 from src.tools.tables import show_table
+from src.tools.exports import export_csv, export_excel
+from time import perf_counter
 
 async def create_sales_agent():
+    start = perf_counter()
+
     model = create_model()
+
+    print(
+        f"[Startup] Bedrock model: "
+        f"{perf_counter() - start:.2f}s"
+    )
+
+    start = perf_counter()
+
     mcp_tools = await get_mcp_tools()
+
+    print(
+        f"[Startup] MCP discovery: "
+        f"{perf_counter() - start:.2f}s"
+    )
 
     if not mcp_tools:
         raise RuntimeError("No MCP tools available.")
 
     local_tools = [
         show_table,
+        export_csv,
+        export_excel,
     ]
 
     tools = [
@@ -21,10 +40,17 @@ async def create_sales_agent():
         *local_tools,
     ]
 
+    start = perf_counter()
+
     agent = create_agent(
         model=model,
         tools=tools,
         system_prompt=SALES_AGENT_SYSTEM_PROMPT,
+    )
+
+    print(
+        f"[Startup] Agent creation: "
+        f"{perf_counter() - start:.2f}s"
     )
 
     return agent
