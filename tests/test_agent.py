@@ -6,7 +6,7 @@ import pytest
 from src.tools.tables import show_table
 from src.agent import agent as sales_agent
 from src.agent.prompts import SALES_AGENT_SYSTEM_PROMPT
-
+from src.tools.exports import export_csv, export_excel
 
 def test_create_sales_agent(monkeypatch):
     mock_model = Mock()
@@ -41,7 +41,12 @@ def test_create_sales_agent(monkeypatch):
 
     mock_create_agent.assert_called_once_with(
         model=mock_model,
-        tools=[*mock_tools, show_table],
+        tools=[
+            *mock_tools,
+            show_table,
+            export_csv,
+            export_excel,
+        ],
         system_prompt=SALES_AGENT_SYSTEM_PROMPT,
     )
 
