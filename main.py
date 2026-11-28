@@ -35,13 +35,54 @@ def show_artifacts(messages):
         if not isinstance(artifact, dict):
             continue
 
-        if artifact.get("type") == "table":
+        artifact_type = artifact.get("type")
+
+        if artifact_type == "table":
             print()
 
             render_table(
                 rows=artifact["rows"],
                 title=artifact["title"],
             )
+
+        elif artifact_type == "file":
+            print("\nArchivo generado correctamente:")
+            print(f"  Nombre: {artifact['filename']}")
+            print(f"  Formato: {artifact['format'].upper()}")
+            print(f"  Registros: {artifact['row_count']}")
+            print(f"  Ubicación: {artifact['path']}")
+
+def show_diagnostics(messages):
+    total_input = 0
+    total_output = 0
+
+    print("\n--- Diagnóstico del agente ---")
+
+    for message in messages:
+        if isinstance(message, AIMessage):
+            metadata = message.response_metadata
+            usage = message.usage_metadata or {}
+
+            total_input += usage.get("input_tokens", 0)
+            total_output += usage.get("output_tokens", 0)
+
+            print("\n[LLM]")
+            print(f"Stop reason: {metadata.get('stopReason')}")
+            print(f"Tokens: {usage}")
+            print(f"Metrics: {metadata.get('metrics')}")
+            print(f"Tool calls: {len(message.tool_calls)}")
+
+        elif isinstance(message, ToolMessage):
+            print(f"\n[Tool Result] {message.name}")
+            print(f"Status: {message.status}")
+            print(f"Content: {str(message.content)[:1000]}")
+
+    print("\n[Total usage]")
+    print(f"Input tokens: {total_input}")
+    print(f"Output tokens: {total_output}")
+    print(f"Total tokens: {total_input + total_output}")
+
+    print("-----------------------------")
 
 async def main():
     print("=" * 50)
