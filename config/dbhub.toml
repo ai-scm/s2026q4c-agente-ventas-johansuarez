@@ -1,0 +1,14 @@
+[[sources]]
+id = "sales"
+description = "Base de datos de ventas de productos tecnologicos"
+dsn = "sqlite:///./../data/ventas.db"
+
+[[tools]]
+name = "execute_sql"
+source = "sales"
+readonly = true
+max_rows = 1000
+
+[[tools]]
+name = "search_objects"
+source = "sales"
