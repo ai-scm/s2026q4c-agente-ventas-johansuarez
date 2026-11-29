@@ -52,6 +52,14 @@ def show_artifacts(messages):
             print(f"  Registros: {artifact['row_count']}")
             print(f"  Ubicación: {artifact['path']}")
 
+        elif artifact_type == "chart":
+            print("\nGráfico generado correctamente:")
+            print(f"  Título: {artifact['title']}")
+            print(f"  Tipo: {artifact['chart_type']}")
+            print(f"  Nombre: {artifact['filename']}")
+            print(f"  Registros: {artifact['row_count']}")
+            print(f"  Ubicación: {artifact['path']}")
+
 def show_diagnostics(messages):
     total_input = 0
     total_output = 0
