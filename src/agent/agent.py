@@ -6,6 +6,7 @@ from src.connectors.mcp_client import get_mcp_tools
 from src.tools.tables import show_table
 from src.tools.exports import export_csv, export_excel
 from time import perf_counter
+from src.tools.charts import generate_chart
 
 async def create_sales_agent():
     start = perf_counter()
@@ -33,6 +34,7 @@ async def create_sales_agent():
         show_table,
         export_csv,
         export_excel,
+        generate_chart,
     ]
 
     tools = [
