@@ -154,7 +154,8 @@ def generate_chart(
     """Genera un gráfico PNG utilizando los resultados
     originales de la última consulta SQL.
 
-    Ejecuta primero la consulta SQL correspondiente.
+    Ejecuta primero la consulta SQL correspondiente si no
+    existen resultados previos que coincidan con la solicitud.
 
     Args:
         chart_type: Tipo de gráfico: bar, barh, line o pie.

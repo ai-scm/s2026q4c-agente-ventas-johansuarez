@@ -78,7 +78,8 @@ def export_csv(filename: str, runtime: ToolRuntime):
     """Exporta los resultados originales de la última
     consulta SQL a un archivo CSV.
 
-    Ejecuta primero la consulta correspondiente.
+    Ejecuta primero la consulta SQL correspondiente si no
+    existen resultados previos que coincidan con la solicitud.
 
     Args:
         filename: Nombre descriptivo del archivo.
@@ -94,7 +95,8 @@ def export_excel(filename: str, runtime: ToolRuntime):
     """Exporta los resultados originales de la última
     consulta SQL a un archivo Excel XLSX.
 
-    Ejecuta primero la consulta correspondiente.
+    Ejecuta primero la consulta SQL correspondiente si no
+    existen resultados previos que coincidan con la solicitud.
 
     Args:
         filename: Nombre descriptivo del archivo.

@@ -10,7 +10,8 @@ def show_table(title: str, runtime: ToolRuntime):
     """Presenta en una tabla los resultados originales de la
     última consulta SQL exitosa.
 
-    Ejecuta primero la consulta SQL correspondiente.
+    Ejecuta primero la consulta SQL correspondiente si no
+    existen resultados previos que coincidan con la solicitud.
 
     Args:
         title: Título descriptivo de la tabla.

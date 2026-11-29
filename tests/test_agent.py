@@ -8,6 +8,9 @@ from src.agent import agent as sales_agent
 from src.agent.prompts import SALES_AGENT_SYSTEM_PROMPT
 from src.tools.exports import export_csv, export_excel
 from src.tools.charts import generate_chart
+from unittest.mock import ANY
+from langgraph.checkpoint.memory import InMemorySaver
+from langchain_core.messages import HumanMessage, AIMessage
 
 def test_create_sales_agent(monkeypatch):
     mock_model = Mock()
@@ -50,6 +53,12 @@ def test_create_sales_agent(monkeypatch):
             generate_chart,
         ],
         system_prompt=SALES_AGENT_SYSTEM_PROMPT,
+        checkpointer=ANY,
+    )
+
+    assert isinstance(
+        mock_create_agent.call_args.kwargs["checkpointer"],
+        InMemorySaver,
     )
 
     mock_get_tools.assert_awaited_once()
@@ -89,17 +98,14 @@ def test_create_agent_without_tools(monkeypatch):
 
 def test_run_question():
     question = "¿Cuántas ventas se registraron?"
+    thread_id = "test-conversation"
 
     expected_result = {
         "messages": [
-            {
-                "role": "user",
-                "content": question,
-            },
-            {
-                "role": "assistant",
-                "content": "Se registraron 1000 ventas.",
-            },
+            HumanMessage(content=question),
+            AIMessage(
+                content="Se registraron 1000 ventas."
+            ),
         ]
     }
 
@@ -110,7 +116,11 @@ def test_run_question():
     )
 
     result = asyncio.run(
-        sales_agent.run_question(mock_agent, question)
+        sales_agent.run_question(
+            mock_agent,
+            question,
+            thread_id,
+        )
     )
 
     mock_agent.ainvoke.assert_awaited_once_with(
@@ -123,6 +133,9 @@ def test_run_question():
             ]
         },
         config={
+            "configurable": {
+                "thread_id": thread_id,
+            },
             "recursion_limit": 20,
         },
     )
@@ -143,7 +156,11 @@ def test_empty_question(question):
         match="Question cannot be empty",
     ):
         asyncio.run(
-            sales_agent.run_question(mock_agent, question)
+            sales_agent.run_question(
+                mock_agent,
+                question,
+                "test-conversation",
+            )
         )
 
     mock_agent.ainvoke.assert_not_awaited()

@@ -3,7 +3,12 @@ import asyncio
 from langchain_core.messages import AIMessage, ToolMessage
 from langgraph.errors import GraphRecursionError
 from src.tools.tables import render_table
-from src.agent.agent import create_sales_agent, run_question
+from src.agent.agent import (
+    create_sales_agent,
+    run_question,
+    get_current_turn_messages,
+)
+from uuid import uuid4
 
 
 def show_tool_calls(messages):
@@ -99,11 +104,16 @@ async def main():
 
     try:
         agent = await create_sales_agent()
+
     except Exception as error:
         print(f"\nError al inicializar el agente: {error}")
         return
 
+    thread_id = str(uuid4())
+
     print("\nAgente inicializado correctamente.")
+    print("Memoria conversacional activada.")
+    print("Escribe '/nuevo' para iniciar otra conversación.")
     print("Escribe 'salir' para finalizar la aplicación.")
 
     while True:
@@ -114,14 +124,28 @@ async def main():
                 print("\nHasta pronto.")
                 break
 
+            if question.lower() == "/nuevo":
+                thread_id = str(uuid4())
+
+                print("\nNueva conversación iniciada.")
+                continue
+
             if not question:
                 continue
 
-            result = await run_question(agent, question)
+            result = await run_question(
+                agent,
+                question,
+                thread_id,
+            )
 
-            show_tool_calls(result["messages"])
-            show_artifacts(result["messages"])
-            
+            current_messages = get_current_turn_messages(
+                result["messages"]
+            )
+
+            show_tool_calls(current_messages)
+            show_artifacts(current_messages)
+
             final_message = result["messages"][-1]
             response = extract_response(final_message)
 
