@@ -9,6 +9,7 @@ from src.agent.agent import (
     get_current_turn_messages,
 )
 from uuid import uuid4
+from src.tools.response_format import format_agent_response
 
 
 def show_tool_calls(messages):
@@ -147,9 +148,16 @@ async def main():
             show_artifacts(current_messages)
 
             final_message = result["messages"][-1]
+
             response = extract_response(final_message)
 
-            print(f"\nAgente: {response}")
+            response = format_agent_response(
+                response,
+                current_messages,
+            )
+
+            if response:
+                print(f"\nAgente: {response}")
 
         except GraphRecursionError:
             print("\nEl agente alcanzó el límite de ejecución.")
